@@ -1,0 +1,237 @@
+.mainnav{
+    height: 70px;
+    width: 1340px;
+    background-color:oklch(13.038% 0.0243 265.955);
+    border-radius: 5px;
+
+}
+.navtag{
+    height: 50px;
+    width: 250px;
+    float: left;
+    color: white;
+    
+    
+}
+.navlink{
+    height: 100px;
+    width: auto;
+    float: right;
+    text-align: center;
+  
+}
+.navlink li{
+    display: inline-block;
+    margin: 40px;
+    margin-top: 10px;
+
+}
+.navlink li a{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-decoration: none;
+    color: white;
+    font-size:20px;
+}
+
+.navlink li a {
+    padding: 8px 12px;
+    transition: 0.3s;
+}
+
+.navlink li a:hover {
+    background-color:green;
+    color: white;
+    border-radius: 2px;
+}
+.main1{
+    height: 450px;
+    width: 470px;
+    position: relative;
+    margin-right: 100px;
+    border-radius: 20px;
+    background-color: goldenrod;
+    float: right;
+    animation: main1 2s ease-in-out forwards;
+    
+}
+@keyframes main1{
+    0%{transform: translateY(-500px);
+       opacity: -0;
+    }
+    100%{transform: translateY(0);
+        opacity: 100;
+    }
+}
+.body{
+    background-color: black;
+}
+
+.text{
+    height: 450px;
+    width: 650px;
+    position: relative;
+    margin-left: 100px;
+    border-radius: 20px;
+    float: left;
+    animation: text 2s ease-in-out forwards;
+    
+}
+@keyframes text{
+    0%{transform: translateX(-500px);
+       opacity: -0;
+    }
+    100%{transform: translateY(0);
+        opacity: 100;
+    }
+}
+.tstyle{
+    color: white;
+    text-align: left;
+    padding-left: 20px;
+    
+}
+.linehight{
+    line-height: 20px;
+}
+.main2{
+    height: 450px;
+    width: 470px;
+    position: relative;
+    margin-left: 100px;
+    border-radius: 20px;
+    background-color: goldenrod;
+    float: left;
+    animation: main2 2s ease-in-out forwards;
+    
+}
+@keyframes main2{
+    0%{transform: translateX(-500px);
+       opacity: -0;
+    }
+    100%{transform: translateY(0);
+        opacity: 100;
+    }
+}
+.maintext2{
+    color: white;
+    padding-left: 600px;
+     line-height: 20px;
+     padding-top: 50px;
+}
+
+.aniabout{
+    animation: maintext2 2s ease-in-out forwards;
+}
+@keyframes maintext2 {
+    0%{transform: translateY(-500px);
+       opacity: -0;
+    }
+    100%{transform: translate(0);
+        opacity: 100;
+    }
+}
+
+.serviceani{
+    color: white;
+    text-align: center;
+    font-size: xxx-large;
+    font-family: 'Courier New', Courier, monospace;
+     animation:serviceani 2s ease-in-out forwards;
+}
+@keyframes serviceani {
+    0%{transform: translateY(-500px);
+       opacity: -0;
+    }
+    100%{transform: translate(0);
+        opacity: 100;
+    }
+}
+.cardmain{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    padding-top: 30px;
+    text-align: center;
+    color: white;
+    border-radius: 20px;
+}
+.web{
+    height: 480px;
+    width:  350px;
+   background-color: rgb(1, 1, 24);
+     border-radius: 20px;
+         box-shadow: 8px 6px 43px 3px rgba(0,255,25,0.75);
+   
+}
+.gra{
+
+    border-radius: 20px;
+    box-shadow: 8px 6px 43px 3px rgba(0,255,25,0.75);
+    height: 460px;
+    width:  350px;
+      background-color: rgb(1, 1, 24);
+
+}
+
+.servicean2{
+    color: white;
+    text-align: center;
+    font-size: xxx-large;
+    font-family: 'Courier New', Courier, monospace;
+     animation:servicean2 2s ease-in-out forwards;
+}
+@keyframes servicean2 {
+    0%{transform: translateY(-500px);
+       opacity: -0;
+    }
+    100%{transform: translate(0);
+        opacity: 100;
+    }
+}
+.procard{
+    height:300px ;
+    width: 500px;
+
+    
+
+}
+.procars{
+    display: flex;
+    gap: 120px;
+    justify-content: center;
+    padding-top: 60px;
+
+}
+.servicean3{
+    color: white;
+    text-align: center;
+    font-size: xxx-large;
+    font-family: 'Courier New', Courier, monospace;
+     animation:servicean3 2s ease-in-out forwards;
+}
+@keyframes servicean3 {
+    0%{transform: translateY(-500px);
+       opacity: -0;
+    }
+    100%{transform: translate(0);
+        opacity: 100;
+    }
+}
+.contect{
+    height: 500px;
+    width: 600px;
+    float: left;
+
+}
+.textid{
+    text-align: center;
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+}
+.foam{
+      height: 500px;
+    width: 675px;
+    float: right;
+   text-align: center;
+}
